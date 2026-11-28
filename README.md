@@ -1,2 +1,2 @@
 # server.config
-Modular Linux server configuration
+My server configuration UwU :3

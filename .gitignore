@@ -1,0 +1,68 @@
+# Editor / IDE
+.idea/
+.vscode/
+
+# Tokens, secrets / credentials
+*.pem
+*.key
+
+.ssh/
+.gnupg/
+secrets/
+credentials/
+.vault_pass
+.vault-password
+
+# Virtual env
+venv/
+.venv/
+
+# Local env
+.env
+.env.*
+!.env.example
+
+# Local config
+*.local.sh
+*.local.yml
+*.local.yaml
+*.local.json
+
+# Logs
+logs/
+*.log
+
+# Cache
+*.pyc
+
+.cache/
+__pycache__/
+
+# Misc
+*~
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# OS
+._*
+.DS_Store
+
+# Generated files
+*.retry
+
+out/
+tmp/
+temp/
+dist/
+build/
+output/
+
+# Backup archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
