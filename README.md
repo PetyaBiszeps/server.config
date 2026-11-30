@@ -1,2 +1,2 @@
 # server.config
-My server configuration UwU :3
+My server(s) configuration UwU :3

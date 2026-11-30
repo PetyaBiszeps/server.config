@@ -1,0 +1,8 @@
+---
+- name: Provision servers
+  hosts: all
+  become: true
+
+  tasks:
+    - name: Check connectivity
+      ansible.builtin.ping:
